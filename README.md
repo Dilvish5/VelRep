@@ -69,29 +69,39 @@ If Gradle cannot find the SDK, create `local.properties` with `sdk.dir=/path/to/
 
 ## Google Play
 
-Google Play takes a signed Android App Bundle (`.aab`). The project is set up for it: it targets API 36
-(required for new apps since 31 August 2026), asks for no permissions and has an adaptive icon.
+Google Play takes a signed Android App Bundle (`.aab`). The project targets API 36 (required for new apps
+since 31 August 2026), asks for no permissions and has an adaptive icon.
 
-1. Create your upload key once (keytool is part of the JDK and asks you to choose a password):
+### Unsigned bundle from GitHub, signed by you (recommended)
+
+Every push runs `.github/workflows/build.yml`, which builds the release bundle **without** any key and
+uploads it as the artifact `VelRep-unsigned-aab`. You sign it on your own computer, so the key never
+leaves it.
+
+1. Create your upload key once (keytool comes with the JDK and asks you to choose a password):
 
        keytool -genkeypair -v -keystore upload-keystore.jks -alias upload -keyalg RSA -keysize 2048 -validity 10000
 
-   Keep this file and its password somewhere safe; every later update is signed with it.
-2. Copy `keystore.properties.example` to `keystore.properties` and fill in the four values.
-   Both files stay out of git.
-3. Build the bundle:
+   Keep this file and its password safe and backed up: every future update must be signed with it.
+2. Download `VelRep-unsigned-aab` from the run on the Actions tab and unzip it (`app-release.aab`).
+3. Sign it (jarsigner also comes with the JDK; it asks for the passwords):
 
-       ./gradlew bundleRelease
+       jarsigner -verbose -sigalg SHA256withRSA -digestalg SHA-256 -keystore upload-keystore.jks app-release.aab upload
 
-   The result is `app/build/outputs/bundle/release/app-release.aab`. Every upload needs a higher version:
-   `./gradlew bundleRelease -PversionCode=2 -PversionName=1.1` (or edit `app/build.gradle.kts`).
+4. Check the signature, then upload `app-release.aab` in Play Console:
 
-Two alternatives that need no `keystore.properties`:
+       jarsigner -verify app-release.aab
 
-- **Android Studio**: *Build > Generate Signed App Bundle or APK > Android App Bundle*. The wizard can create
-  the keystore and builds the `.aab`.
-- **GitHub Actions**: add the four `UPLOAD_*` secrets listed at the top of `.github/workflows/release.yml`,
-  then run the *Release bundle (Google Play)* workflow and download the artifact.
+Each upload to Google Play needs a higher `versionCode`: raise it in `app/build.gradle.kts`, push, and
+use the bundle from that run.
+
+### Other ways to get a signed bundle
+
+- **Locally**: copy `keystore.properties.example` to `keystore.properties`, fill in the four values and run
+  `./gradlew bundleRelease` (or `./gradlew bundleRelease -PversionCode=2 -PversionName=1.1`).
+- **Android Studio**: *Build > Generate Signed App Bundle or APK > Android App Bundle*.
+- **GitHub Actions with your key as secrets**: add the four `UPLOAD_*` secrets listed at the top of
+  `.github/workflows/release.yml`, then run the *Release bundle (Google Play)* workflow.
 
 In Play Console, create the app, upload the `.aab` to a testing track, and complete *App content*: privacy
 policy URL, Data safety form (this app collects and shares no data), Health apps declaration, content

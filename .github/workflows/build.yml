@@ -1,6 +1,9 @@
-# Builds a debug APK on every push, so the app can be installed without Android Studio:
-# open the run under the repository's "Actions" tab and download the "VelRep-debug-apk" artifact.
-name: Build APK
+# Runs on every push and produces two artifacts (repository > Actions > the run > Artifacts):
+#   VelRep-debug-apk          a debug APK to install and try on a phone
+#   VelRep-unsigned-aab       the release App Bundle for Google Play, NOT signed:
+#                             sign it yourself with your upload key (see README.md, "Google Play")
+# Every Google Play upload needs a higher versionCode; set it in app/build.gradle.kts before pushing.
+name: Build
 
 on:
   push:
@@ -17,13 +20,27 @@ jobs:
           distribution: temurin
           java-version: "21"
 
-      - name: Build debug APK
+      - name: Build debug APK and unsigned release bundle
         run: |
           chmod +x gradlew
-          ./gradlew --no-daemon assembleDebug
+          ./gradlew --no-daemon assembleDebug bundleRelease
+
+      - name: Check that the bundle is unsigned
+        run: |
+          if unzip -l app/build/outputs/bundle/release/app-release.aab | grep -q 'META-INF/.*\.RSA'; then
+            echo "::error::The release bundle is signed; this job must never see a signing key."
+            exit 1
+          fi
+          ls -l app/build/outputs/bundle/release/app-release.aab
 
       - uses: actions/upload-artifact@v4
         with:
           name: VelRep-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: VelRep-unsigned-aab
+          path: app/build/outputs/bundle/release/app-release.aab
           if-no-files-found: error
