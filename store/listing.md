@@ -65,8 +65,9 @@ Tablet screenshots and a video are optional; leave them empty.
 - **App or game:** App
 - **Category:** Health & Fitness
 - **Tags:** Workout tracker, Gym, Weightlifting (pick from Play's list; the closest available ones)
-- **Contact email:** CONTACT_EMAIL (required, shown publicly)
-- **Website:** https://github.com/Dilvish5/VelRep (optional)
+- **Contact email:** required by Play and shown publicly. Use a separate address made only for the
+  app (for example a new Gmail), not your personal or company one.
+- **Website:** https://github.com/Dilvish5/VelRep/issues (optional; users can ask questions there instead of by email)
 
 ## App content (Policy > App content)
 
