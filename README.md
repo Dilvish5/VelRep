@@ -103,6 +103,9 @@ use the bundle from that run.
 - **GitHub Actions with your key as secrets**: add the four `UPLOAD_*` secrets listed at the top of
   `.github/workflows/release.yml`, then run the *Release bundle (Google Play)* workflow.
 
+Store listing texts, graphics and the answers for Play Console's forms are in `store/` (start with
+`store/listing.md`). The privacy policy is `PRIVACY.md`, also published from `docs/` when GitHub Pages is on.
+
 In Play Console, create the app, upload the `.aab` to a testing track, and complete *App content*: privacy
 policy URL, Data safety form (this app collects and shares no data), Health apps declaration, content
 rating, target audience and ads (none). The store listing needs a 512 x 512 icon, a 1024 x 500 feature
