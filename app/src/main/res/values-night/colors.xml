@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#10161D</color>
+    <color name="surface">#18212B</color>
+    <color name="text">#E9EDF1</color>
+    <color name="text2">#94A1B0</color>
+    <color name="divider">#2A3541</color>
+
+    <color name="accent">#F7B90F</color>
+    <color name="on_accent">#18222E</color>
+    <color name="data">#338CED</color>
+    <color name="control">#F7B90F</color>
+
+    <color name="box">#2B3846</color>
+    <color name="on_box">#E9EDF1</color>
+    <color name="chip">#232E3A</color>
+    <color name="field">#1C2631</color>
+    <color name="selected_row">#3A3215</color>
+    <color name="grid">#222C37</color>
+    <color name="good">#35C24B</color>
+    <color name="danger">#EF6C6C</color>
+    <color name="ripple">#33FFFFFF</color>
+</resources>

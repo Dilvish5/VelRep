@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VelRep</string>
+
+    <!-- Common -->
+    <string name="menu">Menu</string>
+    <string name="back">Back</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="open">Open</string>
+    <string name="close">Close</string>
+    <string name="all">All</string>
+    <string name="minus">−</string>
+    <string name="plus">+</string>
+    <string name="times">×</string>
+
+    <!-- Tabs -->
+    <string name="tab_log">Log</string>
+    <string name="tab_history">History</string>
+    <string name="tab_reports">Reports</string>
+
+    <!-- Menu -->
+    <string name="menu_exercises">Exercises</string>
+    <string name="menu_unit">Weight unit: %1$s</string>
+    <string name="menu_step">Weight step: %1$s %2$s</string>
+    <string name="menu_csv">Export all data (CSV)</string>
+    <string name="unit_title">Weight unit</string>
+    <string name="unit_changed">Unit label changed. Logged numbers are not converted.</string>
+    <string name="step_title">Step of the + and − weight buttons</string>
+    <string name="menu_privacy">Privacy</string>
+    <!-- Shown in the app; Google Play expects health and fitness apps to state their privacy practices in-app too. -->
+    <string name="privacy_text">VelRep keeps your workouts only on this device, in private app storage.\n\nThe app has no internet access. It shows no ads, uses no analytics, and does not collect or share any personal data.\n\nYour data leaves the device only when you export or share a report or a CSV file yourself.\n\nIf device backup is turned on in the Android settings, the system may include the data of this app in your own device backup.\n\nUninstalling the app or clearing its storage deletes everything you logged.</string>
+
+    <!-- Log tab -->
+    <string name="previous_week">Previous week</string>
+    <string name="next_week">Next week</string>
+    <string name="today_button">Today</string>
+    <string name="frequently_used">Frequently used</string>
+    <string name="all_exercises">All exercises</string>
+    <string name="add_exercise">Add exercise</string>
+    <string name="quick_add">Add again</string>
+    <string name="empty_day">Nothing logged on this day.\nTap “Add exercise” to start.</string>
+    <string name="remove_from_day">Remove exercise</string>
+    <string name="remove_from_day_msg">Delete all sets of “%1$s” logged on %2$s?</string>
+
+    <!-- History tab -->
+    <string name="empty_history">Your workouts will show up here after you log your first set.</string>
+    <string name="delete_workout">Delete workout</string>
+    <string name="delete_workout_msg">Delete the workout of %1$s (%2$d sets)? This cannot be undone.</string>
+
+    <!-- Logging sets -->
+    <string name="weight_label">Weight (%1$s)</string>
+    <string name="weight_hint">0</string>
+    <string name="reps_label">Reps</string>
+    <string name="less_weight">Less weight</string>
+    <string name="more_weight">More weight</string>
+    <string name="fewer_reps">Fewer reps</string>
+    <string name="more_reps">More reps</string>
+    <string name="add_set">Add set</string>
+    <string name="pr_badge">PR</string>
+    <string name="sets_today">Today</string>
+    <string name="no_sets">No sets yet.\nEnter weight and reps below, then tap “Add set”.\nLeave the weight empty for bodyweight exercises.</string>
+    <string name="last_time">Last time, %1$s</string>
+    <string name="personal_best">Personal best %1$s, %2$s</string>
+    <string name="new_best">New personal best: %1$s %2$s</string>
+    <string name="est_1rm">1RM %1$s %2$s</string>
+    <string name="err_weight">Enter a valid weight</string>
+    <string name="err_reps">Enter the number of reps</string>
+
+    <!-- Exercise list -->
+    <string name="pick_title">Choose exercise</string>
+    <string name="manage_title">Exercises</string>
+    <string name="new_button">New</string>
+    <string name="search_hint">Search exercises</string>
+    <string name="empty_list">No exercises here.\nTap “New” to add your own.</string>
+    <string name="create_named">Add “%1$s”</string>
+    <string name="create_hint">Create a new exercise with this name</string>
+    <string name="custom_exercise">%1$s, added by you</string>
+    <string name="new_exercise">New exercise</string>
+    <string name="edit_exercise">Edit exercise</string>
+    <string name="exercise_name">Name</string>
+    <string name="muscle_group">Muscle group</string>
+    <string name="err_name">Enter a name</string>
+    <string name="err_duplicate">An exercise with this name already exists</string>
+    <string name="delete_exercise">Delete exercise</string>
+    <string name="delete_exercise_msg">Delete “%1$s” from the list?</string>
+    <string name="delete_exercise_with_sets">Delete “%1$s” together with its %2$d logged sets? This cannot be undone.</string>
+
+    <!-- Reports tab -->
+    <string name="stat_workouts">workouts</string>
+    <string name="stat_sets">sets</string>
+    <string name="stat_reps">reps</string>
+    <string name="stat_volume">%1$s lifted</string>
+    <string name="sets_by_muscle">Sets by muscle group</string>
+    <string name="exercise_progress">Progress</string>
+    <string name="empty_reports">No workouts logged in this period yet. Charts and statistics appear here once there is something to show.</string>
+    <string name="metric_note">No weights were logged for this exercise, so the chart shows reps.</string>
+    <string name="more_sessions">%1$d older sessions are not shown here; exports include all of them.</string>
+
+    <!-- Export -->
+    <string name="export_report">Export report</string>
+    <string name="export_what">Include in the report</string>
+    <string name="export_all">All exercises, with summary</string>
+    <string name="export_one">Only %1$s</string>
+    <string name="export_pdf">Save PDF</string>
+    <string name="export_txt">Save text</string>
+    <string name="export_share">Share text</string>
+    <string name="share_subject">VelRep progress report</string>
+    <string name="nothing_to_export">Nothing to export in this period</string>
+    <string name="too_long_to_share">This report is too long to share as a message. Save it as a file instead.</string>
+    <string name="file_saved">File saved.</string>
+    <string name="export_failed">Export failed</string>
+    <string name="err_no_file_picker">No file manager is available to choose where to save</string>
+    <string name="err_no_viewer">No app found to open this file</string>
+    <string name="err_no_share_app">No app found to share with</string>
+</resources>

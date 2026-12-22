@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A logged set, as a ruled line: its number in the margin, the set, and what it is worth. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/set_row"
+        android:foreground="?android:attr/selectableItemBackground"
+        android:gravity="center_vertical"
+        android:minHeight="50dp"
+        android:orientation="horizontal"
+        android:paddingStart="6dp"
+        android:paddingEnd="8dp">
+
+        <TextView
+            android:id="@+id/set_number"
+            style="@style/Display"
+            android:layout_width="28dp"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text2"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/set_weight"
+            style="@style/Display"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="22sp" />
+
+        <TextView
+            android:layout_width="26dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="@string/times"
+            android:textColor="@color/text2"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/set_reps"
+            style="@style/RepBox"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:layout_marginEnd="0dp"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/set_pr"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:background="@drawable/pr_badge"
+            android:paddingStart="6dp"
+            android:paddingTop="1dp"
+            android:paddingEnd="6dp"
+            android:paddingBottom="1dp"
+            android:text="@string/pr_badge"
+            android:textColor="@color/on_accent"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/set_extra"
+            style="@style/TextLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp" />
+    </LinearLayout>
+
+    <View style="@style/Rule" />
+</LinearLayout>

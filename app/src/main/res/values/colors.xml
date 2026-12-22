@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Chalk and iron: a cool chalk-white page, gunmetal ink. -->
+    <color name="bg">#ECEFF2</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text">#18222E</color>
+    <color name="text2">#586474</color>
+    <color name="divider">#D5DBE2</color>
+
+    <!-- Plate yellow marks what you act on: the main button, today, a personal record. -->
+    <color name="accent">#F7B90F</color>
+    <color name="on_accent">#18222E</color>
+    <!-- Blue is reserved for measured data: the chart line and the bars. -->
+    <color name="data">#257DE0</color>
+    <!-- System controls and dialog buttons (colorAccent); yellow text would be unreadable on white. -->
+    <color name="control">#18222E</color>
+
+    <color name="box">#18222E</color>          <!-- the rep boxes -->
+    <color name="on_box">#FFFFFF</color>
+    <color name="chip">#DDE3E9</color>
+    <color name="field">#FFFFFF</color>
+    <color name="selected_row">#FCEFC4</color>
+    <color name="grid">#DDE2E8</color>
+    <color name="good">#0B7A1C</color>
+    <color name="danger">#C6282B</color>
+    <color name="ripple">#24000000</color>
+    <color name="launcher_bg">#F7B90F</color>
+</resources>

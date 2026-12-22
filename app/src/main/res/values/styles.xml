@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Two typefaces. Anton (res/font/anton.ttf) sets every number you lift and the screen titles;
+        the system sans (Roboto) sets everything else.
+    -->
+    <style name="Display">
+        <item name="android:fontFamily">@font/anton</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textColor">@color/text</item>
+    </style>
+
+    <style name="TextTitle" parent="Display">
+        <item name="android:textSize">24sp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+
+    <!-- Heading of a block inside a page. -->
+    <style name="TextHeading">
+        <item name="android:textColor">@color/text</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="TextSection">
+        <item name="android:textColor">@color/text2</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="TextLabel">
+        <item name="android:textColor">@color/text2</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <style name="TextBody">
+        <item name="android:textColor">@color/text</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="StatValue" parent="Display">
+        <item name="android:textSize">26sp</item>
+        <item name="android:maxLines">1</item>
+    </style>
+
+    <style name="IconButton">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:background">?android:attr/selectableItemBackgroundBorderless</item>
+        <item name="android:scaleType">center</item>
+        <item name="android:tint">@color/text</item>
+    </style>
+
+    <style name="ButtonPrimary">
+        <item name="android:layout_height">52dp</item>
+        <item name="android:background">@drawable/btn_primary</item>
+        <item name="android:textColor">@color/on_accent</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:paddingStart">20dp</item>
+        <item name="android:paddingEnd">20dp</item>
+    </style>
+
+    <style name="ButtonSecondary">
+        <item name="android:layout_height">52dp</item>
+        <item name="android:background">@drawable/btn_secondary</item>
+        <item name="android:textColor">@color/text</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+    </style>
+
+    <!-- The round - and + buttons next to the weight and reps fields. -->
+    <style name="StepButton">
+        <item name="android:layout_width">44dp</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:background">@drawable/btn_round</item>
+        <item name="android:textColor">@color/text</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="NumberField" parent="Display">
+        <item name="android:layout_height">52dp</item>
+        <item name="android:background">@drawable/field</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:selectAllOnFocus">true</item>
+        <item name="android:importantForAutofill">no</item>
+    </style>
+
+    <!-- One box per set, holding the number of reps: "85 kg x [8][7][6][6]". -->
+    <style name="RepBox" parent="Display">
+        <item name="android:layout_width">30dp</item>
+        <item name="android:layout_height">30dp</item>
+        <item name="android:layout_marginEnd">4dp</item>
+        <item name="android:background">@drawable/rep_box</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/on_box</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:maxLines">1</item>
+    </style>
+
+    <!-- The same boxes for a past session shown as a reference: outlined, not filled. -->
+    <style name="RepBoxGhost" parent="RepBox">
+        <item name="android:background">@drawable/rep_box_ghost</item>
+        <item name="android:textColor">@color/text2</item>
+    </style>
+
+    <!-- A hairline between ledger entries. -->
+    <style name="Rule">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">@color/divider</item>
+    </style>
+</resources>

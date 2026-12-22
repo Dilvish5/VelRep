@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The same line for a past session shown as a reference: lighter weight, outlined boxes. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingTop="3dp"
+    android:paddingBottom="3dp">
+
+    <TextView
+        android:id="@+id/row_weight"
+        style="@style/Display"
+        android:layout_width="74dp"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:textColor="@color/text2"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/row_times"
+        android:layout_width="22dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textColor="@color/text2"
+        android:textSize="15sp" />
+
+    <TextView
+        android:id="@+id/rep1"
+        style="@style/RepBoxGhost" />
+
+    <TextView
+        android:id="@+id/rep2"
+        style="@style/RepBoxGhost" />
+
+    <TextView
+        android:id="@+id/rep3"
+        style="@style/RepBoxGhost" />
+
+    <TextView
+        android:id="@+id/rep4"
+        style="@style/RepBoxGhost" />
+
+    <TextView
+        android:id="@+id/rep5"
+        style="@style/RepBoxGhost" />
+
+    <TextView
+        android:id="@+id/rep6"
+        style="@style/RepBoxGhost" />
+</LinearLayout>
